@@ -7,7 +7,7 @@
 
 body {
     background: linear-gradient(#041529 0%, #041121 33.33%, #031b3b 66.67%, #0c2a44 100%);
-    height: 100vh;
+    height: 110vh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -65,7 +65,8 @@ body {
     font-weight: 670;
     margin-top: 5rem;
     direction: ltr;
-    
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 20px;
 }
 .container__texto {
     margin: 16px 0 16px 0;
