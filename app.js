@@ -12,7 +12,7 @@ function exibirTextoNaTela(tag, texto){
 
 function mensagemInicial(){
     exibirTextoNaTela("h1", "Jogo do número secreto");
-    exibirTextoNaTela("p", `escolha um numero entre 1 e ${numeroMaximo}`);
+    exibirTextoNaTela("p", `escolha um número entre 1 e ${numeroMaximo}`);
 }
 
 mensagemInicial()
@@ -21,15 +21,15 @@ function verificarChute() {
     let numero_chutado = document.querySelector('input').value;
     if (numero_chutado == numeroSecreto){
         let pluralOuNao = tentativas > 1 ? "tentativas" : "tentativa";
-        exibirTextoNaTela("h1", "Parabens!, voce acertou!");
-        exibirTextoNaTela("p", `Isso aí! Você descobriu o numero secreto com ${tentativas} ${pluralOuNao}`);
+        exibirTextoNaTela("h1", "Parabéns!, você acertou!");
+        exibirTextoNaTela("p", `Isso aí! Você descobriu o número secreto com ${tentativas} ${pluralOuNao}`);
         document.getElementById('reiniciar').removeAttribute('disabled')
         somDeAcerto.play();
     } else{
      if(numeroSecreto < numero_chutado & numero_chutado != numeroSecreto){
-         exibirTextoNaTela("p", `O Numero é menor que ${numero_chutado}`);
+         exibirTextoNaTela("p", `O Número é menor que ${numero_chutado}`);
         } else{
-     exibirTextoNaTela("p", `O Numero é maior que ${numero_chutado}`);
+     exibirTextoNaTela("p", `O Número é maior que ${numero_chutado}`);
      }
      tentativas++
      limparCaixaDeTexto()
@@ -65,12 +65,12 @@ function limparCaixaDeTexto() {
 }
 
 function AlterarDificuldadeDoJogo() {
-    let alteracaoNumero = Number(prompt("Insira o numero maximo que o jogo podera ir:"));
+    let alteracaoNumero = Number(prompt("Insira o número maximo que o jogo poderá ir:"));
     if (alteracaoNumero == null){
-        let alteracaoNumero = Number(prompt("Insira o numero maximo que o jogo podera ir:"));
+        let alteracaoNumero = Number(prompt("Insira o número maximo que o jogo poderá ir:"));
     };
     if (alteracaoNumero < 2){
-        let alteracaoNumero = Number(prompt("Insira o numero maximo que o jogo podera ir(acima de dois):"));
+        let alteracaoNumero = Number(prompt("Insira o número maximo que o jogo poderá ir(acima de dois):"));
     }
     numeroMaximo = alteracaoNumero;
     console.log(numeroMaximo && alteracaoNumero);
