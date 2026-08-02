@@ -27,9 +27,9 @@ function verificarChute() {
         somDeAcerto.play();
     } else{
      if(numeroSecreto < numero_chutado & numero_chutado != numeroSecreto){
-         exibirTextoNaTela("p", `O Número é menor que ${numero_chutado}`);
+         exibirTextoNaTela("p", `O número é menor que ${numero_chutado}`);
         } else{
-     exibirTextoNaTela("p", `O Número é maior que ${numero_chutado}`);
+     exibirTextoNaTela("p", `O número é maior que ${numero_chutado}`);
      }
      tentativas++
      limparCaixaDeTexto()
