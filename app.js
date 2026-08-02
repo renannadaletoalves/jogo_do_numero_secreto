@@ -22,7 +22,7 @@ function verificarChute() {
     if (numero_chutado == numeroSecreto){
         let pluralOuNao = tentativas > 1 ? "tentativas" : "tentativa";
         exibirTextoNaTela("h1", "Parabens!, voce acertou!");
-        exibirTextoNaTela("p", `Isso ai! Você descobriu o numero secreto com ${tentativas} ${pluralOuNao}`);
+        exibirTextoNaTela("p", `Isso aí! Você descobriu o numero secreto com ${tentativas} ${pluralOuNao}`);
         document.getElementById('reiniciar').removeAttribute('disabled')
         somDeAcerto.play();
     } else{
@@ -79,5 +79,6 @@ function AlterarDificuldadeDoJogo() {
     geradorDeNumeroAleatorio();
     numeroSecreto = geradorDeNumeroAleatorio();
     listaNumeroGerados = [];
+    tenativas = 1
 }
 
